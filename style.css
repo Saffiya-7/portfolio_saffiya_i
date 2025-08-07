@@ -1,0 +1,236 @@
+body {
+  background: #795F80;
+  color: #fff;
+  font-family: 'Poppins', 'Inter', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+/* Framer Motion-like entrance animations */
+.hidden {
+  opacity: 0;
+  transform: translateY(60px) scale(0.98);
+  transition: opacity 0.7s cubic-bezier(.4,0,.2,1), transform 0.7s cubic-bezier(.4,0,.2,1);
+}
+.show {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+body {
+  background: #795F80;
+  color: #FFF0F5;
+  font-family: 'Poppins', 'Inter', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #6a4c7a;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.nav-logo {
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: #D8BFD8;
+  letter-spacing: 2px;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+.nav-links li a {
+  color: #FFF0F5;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+.nav-links li a:hover {
+  color: #D8BFD8;
+}
+.nav-toggle {
+  display: none;
+  font-size: 2rem;
+  color: #D8BFD8;
+  cursor: pointer;
+}
+
+.section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 0 2rem 0;
+  scroll-snap-align: start;
+}
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: 0 auto;
+  background: rgba(255, 240, 245, 0.03);
+  border-radius: 18px;
+  box-shadow: 0 4px 32px 0 rgba(120, 95, 128, 0.15);
+  padding: 2.5rem 2rem;
+}
+.home-container {
+  text-align: center;
+}
+.main-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #D8BFD8;
+  margin-bottom: 1.2rem;
+  letter-spacing: 1px;
+}
+.summary {
+  font-size: 1.2rem;
+  color: #FFF0F5;
+  margin-bottom: 0;
+}
+.section-title {
+  font-size: 2rem;
+  color: #D8BFD8;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+.skills-list {
+  font-size: 1.1rem;
+  line-height: 2;
+  padding-left: 1.2rem;
+}
+.projects-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+.project-box {
+  background: #fff;
+  color: #795F80;
+  border-radius: 14px;
+  box-shadow: 0 2px 16px 0 rgba(120, 95, 128, 0.10);
+  padding: 1.5rem 1.2rem;
+  width: 290px;
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.project-box:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 8px 32px 0 #D8BFD8;
+}
+.project-box h3 {
+  color: #795F80;
+  margin-top: 0;
+  margin-bottom: 0.7rem;
+}
+.project-box p {
+  color: #795F80;
+  margin-bottom: 1rem;
+}
+.project-links {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+.live-demo, .repo-link {
+  background: #D8BFD8;
+  color: #795F80;
+  padding: 0.5rem 1.2rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s, color 0.3s;
+  display: inline-block;
+}
+.live-demo:hover, .repo-link:hover {
+  background: #795F80;
+  color: #fff;
+}
+.education-box {
+  background: #6a4c7a;
+  border-radius: 14px;
+  padding: 1.2rem 1rem;
+  margin-bottom: 1.2rem;
+  box-shadow: 0 2px 16px 0 rgba(120, 95, 128, 0.10);
+}
+.education-box h3 {
+  color: #D8BFD8;
+  margin-top: 0;
+}
+.contact-container {
+  text-align: left;
+}
+.contact-list {
+  list-style: none;
+  padding: 0;
+  font-size: 1.1rem;
+}
+.contact-list li {
+  margin-bottom: 0.7rem;
+}
+.contact-list a {
+  color: #D8BFD8;
+  text-decoration: underline;
+  transition: color 0.3s;
+}
+.contact-list a:hover {
+  color: #FFF0F5;
+}
+
+@media (max-width: 900px) {
+  .container {
+    padding: 1.5rem 0.7rem;
+  }
+  .projects-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1rem 1rem;
+  }
+  .nav-links {
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+    display: none;
+    background: #6a4c7a;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    padding: 1rem 0;
+    border-radius: 0 0 12px 12px;
+  }
+  .nav-links.active {
+    display: flex;
+  }
+  .nav-toggle {
+    display: block;
+    margin-left: auto;
+  }
+  .main-title {
+    font-size: 1.5rem;
+  }
+  .section-title {
+    font-size: 1.3rem;
+  }
+  .project-box {
+    width: 100%;
+  }
+}
